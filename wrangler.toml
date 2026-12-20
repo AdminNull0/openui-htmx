@@ -1,0 +1,13 @@
+name = "openui-htmx"
+main = "src/worker.ts"
+compatibility_date = "2025-01-01"
+compatibility_flags = ["nodejs_compat"]
+account_id = "c3e7b928d67f0b919635b1e50d1525d2"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+[[services]]
+binding = "NULL_AI_GATEWAY"
+service = "null-ai-gateway"
